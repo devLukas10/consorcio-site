@@ -283,7 +283,7 @@ export default function Home (){
                             <Link className="border border-primary text-primary rounded-[5px] p-[10px] " >Consórcio de Notebook</Link>
                         </div>
                     </div>
-                    <div className="flex items-center w-[100%] m-[10px] h-[400px] rounded-[10px]  justify-center bg-gray-300">Image...</div>
+                    <div className="banner-4 flex items-center w-[100%] m-[10px] h-[400px] rounded-[10px]  justify-center bg-gray-300"/>
                     
                 </div>
                 {/* * Tudo que você precisa saber sobre consórcio * */}
