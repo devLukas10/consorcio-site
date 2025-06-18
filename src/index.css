@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* custom fonts */
+@font-face {
+    font-family: 'Raghteous';
+    src: url('./assets/fonts/DMSans_18pt-Medium.ttf') format('truetype');
+    font-style: normal;
+}  
+@font-face {
+    font-family: "Nunito";
+    src: url('./assets/fonts/Nunito-Regular.ttf') format('truetype');
+    font-style: normal;
+    font-optical-sizing: auto;
+}
+
+@font-face {
+    font-family: 'Nunito-SemiBold';
+    src: url('./assets/fonts/Nunito-SemiBold.ttf') format('truetype');
+}
+:root{
+    --primary: #4c00ff;
+    --primary-dark: #0d0a13;
+    --grey: gray;
+    --grey-300: #d9d9d9;
+    --grey-500: #646464;
+    --dark: #000;
+    --light: #fff;
+    --dark-grey: #1d1d1d;
+    --blus-light: #496479;
+}
+/*********/
+*::-webkit-scrollbar{width: 0;}
+body{
+background-color: var(light);
+overflow-x: hidden;
+overflow-y: auto;
+}
+*{
+font-weight: 500;
+outline: none;
+text-decoration: none;
+font-size: 11pt;
+font-family: "Raghteous";
+background-color: transparent;
+background-repeat: no-repeat;
+background-size: cover;
+}
+span, h1, small, p, h2, h3{user-select: none; color: var(--primary-dark); }
+h1{font-weight: 600;}
+/********** */
+.root-container{overflow-y: auto;}
+.mobils-views{display: none;}
+/********* mob-menu********/
+#mob-menu.active{left: 0;z-index: 2;}
+.slick-track{position: relative; z-index: -1 !important;}
+.app-cover-install{background-image: url(./assets/images/bg-1.jpg);}
+.faq-out.active{height: max-content;min-height: max-content;max-height: max-content;}
+.banne-1{background-image: url(./assets/images/banner-3.png);
+background-position: bottom;background-size: contain;
+}
+/* */
+@media screen and (max-width: 900px) {
+.desktop-views{display: none;}
+.mobils-views{display: flex;}
+.banne-1{display: none;}
+.banner-max{width: 100%;}
+.banner-mob{
+max-width: 100%;
+height: 500px;
+background-image: url(./assets/images/banner-3.png);
+background-position-y: 100%;
+background-position-x: -0%;
+background-size: contain;
+height: 500px;
+justify-content: center;
+}
+.banner-mob *{margin-left: 5%;}
+/*  mob-container   */
+.mob-container{width: 100%; justify-content: center; align-items: center;}
+.mob-container-2{justify-content: center;}
+.mob-min-card{width: 90%;}
+.mb-card-m {margin: 10px 10px 10px 0;}
+.mob-container h2{max-width: 90%;}
+.card-reverse-1{flex-direction: column-reverse;}
+.card-reverse-1 img{margin: 15px 0 15px 0;}
+.card-reverse-1 h1{max-width: 100%;margin-bottom: 10px;}
+.car-reverse-2, .car-reverse-3{flex-direction: column;}
+.car-reverse-3 a{width: 100%; margin: 10px; text-align: center;}
+.app-cover-install{background-position: center;}
+}
+@media screen and (max-width: 359px) {}
