@@ -1,100 +1,70 @@
-# 🕒 MuanaWatch – Loja de Relógios Online
+# Consórcio Site
 
-Loja virtual moderna de relógios, construída com **React** e **Tailwind CSS**, com foco em performance, experiência do usuário e design responsivo. O checkout é estilizado com cartão de pagamento (estilo Stripe), e o catálogo é filtrado por categorias como masculino, feminino, smartwatches, esportivos e mais.
-
----
-
-## 📸 Preview
-
-> ⚠️ Adicione aqui prints do projeto ou uma demo hospedada
+Landing page responsiva para apresentação e captação de clientes de planos de consórcio voltados para **telemóveis (smartphones) e computadores**, desenvolvida com **React, Vite e Tailwind CSS**.
 
 ---
 
-## 🚀 Funcionalidades
-
-- 🛒 Catálogo de produtos com imagens, preços e detalhes
-- 🔍 Filtros por categoria, tipo, faixa de preço e marca
-- ❤️ Sistema de favoritos (opcional)
-- 🧾 Carrinho de compras com cálculo de total
-- 💳 Checkout com cartão animado (com react-credit-cards)
-- 🌐 Layout 100% responsivo (mobile/tablet/desktop)
-- ✨ Design elegante, com foco em produtos de luxo e estilo
+## 🛠️ Stack & Tecnologias
+- **Front-end:** React, Vite
+- **Estilização:** Tailwind CSS (design responsivo mobile-first)
+- **Qualidade & Build:** ESLint, bundling otimizado via Vite
 
 ---
 
-## 🧩 Tecnologias Utilizadas
-
-- [React](https://reactjs.org/)
-- [Tailwind CSS](https://tailwindcss.com/)
-- [React Router](https://reactrouter.com/)
-- [React Context API] – para gerenciamento de carrinho
-- [react-credit-cards-2](https://github.com/amarofashion/react-credit-cards) – cartão de crédito visual
-- [Vite](https://vitejs.dev/) – build rápido e leve
+## 🏗️ Arquitetura e Decisões Técnicas
+- **Componentização de Interface:** Estrutura dividida em seções independentes e reutilizáveis (Hero, planos/categorias de dispositivos, funcionamento do consórcio, benefícios, FAQ e chamada para ação).
+- **Design Responsivo (Mobile-First):** Layout adaptado para dispositivos móveis, tablets e desktop utilizando classes utilitárias do Tailwind CSS.
+- **Performance de Carregamento:** Build estático otimizado via Vite para carregamento rápido em redes móveis.
 
 ---
 
-## 📁 Estrutura de Pastas (Exemplo)
+## 📁 Estrutura de Pastas
+```text
+consorcio-site/
+├── public/           # Assets estáticos, ícones e imagens de produtos
+├── src/
+│   ├── components/   # Componentes reutilizáveis e seções da landing page
+│   ├── assets/       # Recursos visuais e mídias locais
+│   ├── App.jsx       # Composição principal da página
+│   └── main.jsx      # Ponto de entrada da aplicação React
+├── index.html
+├── package.json
+└── tailwind.config.js
 
-├── assets/ # Imagens e ícones
-├── components/ # Componentes reutilizáveis (Header, Footer, Card, etc.)
-├── pages/ # Páginas principais (Home, Produto, Checkout, etc.)
-├── data/ # Mock de produtos e categorias
-├── context/ # Contextos globais (ex: Carrinho)
-├── App.jsx
-└── main.jsx
-
-[Relógios]
- ├── Masculino
- ├── Feminino
- ├── Smartwatches
- ├── Esportivos
- ├── Clássicos
- ├── À prova d'água
- ├── Até R$ 500
- └── Marcas
-      ├── Casio
-      ├── Fossil
-      └── Seiko
-
+```
 
 ---
 
-## 📦 Como rodar localmente
+## ⚙️ Como Executar Localmente
+
+### Pré-requisitos
+
+* **Node.js** (v18+)
+* Gerenciador de pacotes (`npm`, `yarn` ou `pnpm`)
+
+### Passo a passo
 
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/seu-usuario/muanawatch.git
+git clone [https://github.com/devLukas10/consorcio-site.git](https://github.com/devLukas10/consorcio-site.git)
 
-# 2. Acesse a pasta
-cd muanawatch
+# 2. Acesse o diretório do projeto
+cd consorcio-site
 
 # 3. Instale as dependências
 npm install
 
-# 4. Rode o projeto
+# 4. Inicie o servidor de desenvolvimento
 npm run dev
 
+```
 
-🛠️ Planejamento Futuro
-Integração com Stripe ou PayPal
+### Build de Produção
 
-Sistema de login e pedidos
+```bash
+npm run build
+``
 
-Painel admin para gerenciamento de produtos
+```uir seus projetos em **Next.js** e **Expo (React Native)**. Qual é o **Pin 4**?
 
-Integração com Firebase (para estoque e pagamentos)
-
-SEO e deploy no Vercel ou Netlify
-
-📜 Licença
-Este projeto está sob a licença MIT.
-
-✍️ Autora
-Desenvolvido por Lucas (MuanaSoft) • 💼 Portfólio
-
-
-            
-            <div className="sigle-widgt flex w-full items-center justify-center mt-[30px] is-desktop ">
-                
-                
-           
+```
